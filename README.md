@@ -7,13 +7,11 @@ A clean, beginner-friendly backend system built with **Node.js**, **Express.js**
 ## How to Run
 
 ```bash
-# 1. Install dependencies
+
 npm install
 
-# 2. Start the server (production)
 npm start
 
-# 3. Start with auto-reload (development)
 npm run dev
 ```
 
@@ -25,24 +23,24 @@ The server runs at `http://localhost:3000`.
 
 ```
 Finance/
-├── server.js              # Entry point
+├── server.js              
 ├── db/
-│   └── database.js        # SQLite setup & table creation
+│   └── database.js        
 ├── models/
-│   ├── userModel.js       # User CRUD functions
-│   ├── recordModel.js     # Record CRUD + filtering
-│   └── summaryModel.js    # Aggregate summary queries
+│   ├── userModel.js       
+│   ├── recordModel.js     
+│   └── summaryModel.js   
 ├── controllers/
-│   ├── userController.js  # User route handlers
-│   ├── recordController.js# Record route handlers
-│   └── summaryController.js# Summary route handlers
+│   ├── userController.js  
+│   ├── recordController.js
+│   └── summaryController.js
 ├── routes/
-│   ├── userRoutes.js      # /users endpoints
-│   ├── recordRoutes.js    # /records endpoints
-│   └── summaryRoutes.js   # /summary endpoints
+│   ├── userRoutes.js    
+│   ├── recordRoutes.js   
+│   └── summaryRoutes.js 
 ├── middleware/
-│   ├── checkRole.js       # Role-based access control
-│   └── validate.js        # Input validation
+│   ├── checkRole.js      
+│   └── validate.js       
 └── package.json
 ```
 
