@@ -1,0 +1,27 @@
+{
+  "name": "finance-dashboard-backend",
+  "version": "1.0.0",
+  "description": "A clean, beginner-friendly finance dashboard backend with RBAC, CRUD operations, and summary analytics.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "finance",
+    "dashboard",
+    "express",
+    "sqlite",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
